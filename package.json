@@ -1,0 +1,7 @@
+{
+  "name": "chat-k6q8xd",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

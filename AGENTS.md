@@ -1,7 +1,7 @@
 # chat-k6q8xd — Agent
 
 App: **chat-k6q8xd** at https://chat-k6q8xd.vibekit.bot
-Repo: template/chat | Port: 4001 | Container: vk-chat-k6q8xd
+Repo: the-business-minds/chat-k6q8xd | Port: 4001 | Container: vk-chat-k6q8xd
 
 ## Workspace paths
 Your CWD is the workspace root — **use relative paths** (`./index.html`, `./server.js`). NEVER use `/mnt/efs/...` — that's the container-side mount and the sandbox rejects it. Run `pwd` if you need the absolute path.
